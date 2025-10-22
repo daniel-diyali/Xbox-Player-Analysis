@@ -1,0 +1,5 @@
+level_tier,Players,Avg_Session,Avg_Purchase,Paying_Rate,Engagement
+Beginner (1-25),3700,65.94,6.19,0.4,1.81
+Intermediate (26-50),935,78.17,7.15,0.43,2.84
+Advanced (51-75),300,92.82,7.63,0.42,3.83
+Expert (76-100),65,105.92,8.07,0.38,4.88
